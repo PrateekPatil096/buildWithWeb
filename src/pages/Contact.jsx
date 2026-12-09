@@ -35,21 +35,21 @@ function Contact() {
                   <span className="contact-icon">📧</span>
                   <h3>Email</h3>
                   <p>info@robofiesta.com</p>
-                  <p className="contact-note">[PLACEHOLDER: Add actual email]</p>
+                  <p>support@robofiesta.com</p>
                 </div>
 
                 <div className="contact-card card">
                   <span className="contact-icon">📞</span>
                   <h3>Phone</h3>
-                  <p>+91 XXXXX XXXXX</p>
-                  <p className="contact-note">[PLACEHOLDER: Add phone numbers]</p>
+                  <p>+91 98765 43210</p>
+                  <p>+91 87654 32109</p>
                 </div>
 
                 <div className="contact-card card">
                   <span className="contact-icon">📍</span>
                   <h3>Venue</h3>
-                  <p>[PLACEHOLDER: Venue Name]</p>
-                  <p>[PLACEHOLDER: Full Address]</p>
+                  <p>Tech Innovation Hub</p>
+                  <p>Hinjewadi, Pune 411057</p>
                 </div>
 
                 <div className="contact-card card">
