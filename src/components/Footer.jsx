@@ -45,9 +45,9 @@ function Footer() {
           <div className="footer-contact">
             <h4>Contact Us</h4>
             <ul>
-              <li>📍 [PLACEHOLDER: Venue Address]</li>
+              <li>📍 Tech Innovation Hub, Pune</li>
               <li>📧 info@robofiesta.com</li>
-              <li>📞 +91 XXXXX XXXXX</li>
+              <li>📞 +91 98765 43210</li>
             </ul>
           </div>
         </div>
