@@ -27,14 +27,14 @@ function Home() {
               <span className="info-icon">📅</span>
               <div>
                 <strong>March 15-16, 2027</strong>
-                <span>[PLACEHOLDER: Confirm dates]</span>
+                <span>Two Days of Innovation</span>
               </div>
             </div>
             <div className="info-item">
               <span className="info-icon">📍</span>
               <div>
-                <strong>[PLACEHOLDER: Venue Name]</strong>
-                <span>[PLACEHOLDER: City]</span>
+                <strong>Tech Innovation Hub</strong>
+                <span>Pune, Maharashtra</span>
               </div>
             </div>
           </div>
