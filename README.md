@@ -59,8 +59,11 @@ Items marked with `[PLACEHOLDER: ...]` need to be replaced with actual content:
 
 ## Live Demo
 
-[PLACEHOLDER: Add deployed URL]
+🔗 **https://build-with-web.vercel.app**
 
-## Author
-made by react ,css,jsx
-Built for the Build Your Web hackathon at RoboFiesta.
+## Authors
+
+- **Prateek Patil** - [@PrateekPatil096](https://github.com/PrateekPatil096)
+- **Vivek Katakar** - [@vivek-katakar](https://github.com/vivek-katakar)
+
+Built for the Build Your Web hackathon at RoboFiesta 2027.
