@@ -1,0 +1,162 @@
+.sponsor-tier {
+  margin-bottom: 3rem;
+}
+
+.tier-title {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.title-tier {
+  color: var(--primary);
+  font-size: 1.5rem;
+}
+
+.gold-tier {
+  color: #ffd700;
+}
+
+.silver-tier {
+  color: #c0c0c0;
+}
+
+.bronze-tier {
+  color: #cd7f32;
+}
+
+.sponsor-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.sponsor-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Title Sponsor */
+.title-item {
+  min-width: 300px;
+  min-height: 200px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  box-shadow: var(--glow-primary);
+}
+
+.sponsor-logo-big {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+}
+
+.sponsor-name-big {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Gold Sponsors */
+.gold-item {
+  min-width: 200px;
+  min-height: 150px;
+  border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.gold-item:hover {
+  border-color: rgba(255, 215, 0, 0.5);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.sponsor-logo-medium {
+  font-size: 3.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.sponsor-name-medium {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Silver & Bronze Sponsors */
+.silver-item,
+.bronze-item {
+  min-width: 150px;
+  min-height: 120px;
+}
+
+.silver-item {
+  border: 1px solid rgba(192, 192, 192, 0.3);
+}
+
+.bronze-item {
+  border: 1px solid rgba(205, 127, 50, 0.3);
+}
+
+.sponsor-logo-small {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.sponsor-name-small {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Become a Sponsor */
+.become-sponsor {
+  text-align: center;
+  padding: 3rem 2rem;
+  margin-top: 4rem;
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+  background: transparent;
+}
+
+.become-sponsor h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.become-sponsor p {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sponsor-benefits {
+  color: var(--text-muted) !important;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem !important;
+}
+
+@media (max-width: 768px) {
+  .sponsor-item {
+    padding: 1.5rem;
+  }
+
+  .title-item {
+    min-width: 100%;
+  }
+
+  .gold-item {
+    min-width: 45%;
+  }
+
+  .silver-item,
+  .bronze-item {
+    min-width: 45%;
+  }
+}
