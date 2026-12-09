@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { events, sponsors } from '../data/events';
 import EventCard from '../components/EventCard';
+import Countdown from '../components/Countdown';
 import './Home.css';
 
 function Home() {
@@ -45,6 +46,7 @@ function Home() {
               Explore Events
             </Link>
           </div>
+          <Countdown targetDate="2027-03-15T09:00:00" />
           <div className="hero-stats">
             <div className="stat">
               <span className="stat-number">8+</span>
