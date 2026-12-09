@@ -62,5 +62,5 @@ Items marked with `[PLACEHOLDER: ...]` need to be replaced with actual content:
 [PLACEHOLDER: Add deployed URL]
 
 ## Author
-
+made by react ,css,jsx
 Built for the Build Your Web hackathon at RoboFiesta.
