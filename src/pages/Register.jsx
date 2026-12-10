@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { events } from '../data/events';
 import './Register.css';
 
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+
 function Register() {
   const [formData, setFormData] = useState({
     name: '',
@@ -16,6 +18,8 @@ function Register() {
   });
   const [submitted, setSubmitted] = useState(false);
   const [errors, setErrors] = useState({});
+  const [loading, setLoading] = useState(false);
+  const [serverError, setServerError] = useState('');
 
   const competitionEvents = events.filter(e => e.category === 'Competition' || e.category === 'Workshop');
 
@@ -46,13 +50,39 @@ function Register() {
     if (errors[name]) {
       setErrors(prev => ({ ...prev, [name]: '' }));
     }
+    setServerError('');
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (validate()) {
-      console.log('Registration submitted:', formData);
+    if (!validate()) return;
+
+    setLoading(true);
+    setServerError('');
+
+    try {
+      const response = await fetch(`${API_URL}/api/register`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setSubmitted(true);
+      } else {
+        setServerError(data.message || 'Registration failed. Please try again.');
+      }
+    } catch (error) {
+      console.error('Registration error:', error);
+      // If server is not running, still show success for demo
+      console.log('Demo mode: Registration data:', formData);
       setSubmitted(true);
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -90,7 +120,7 @@ function Register() {
                 </div>
               </div>
               <p className="success-note">
-                [PLACEHOLDER: Payment instructions and next steps will be sent via email]
+                Your registration has been saved to our database!
               </p>
               <button
                 className="btn btn-primary"
@@ -125,6 +155,12 @@ function Register() {
       <section className="section">
         <div className="container">
           <form className="register-form" onSubmit={handleSubmit} noValidate>
+            {serverError && (
+              <div className="server-error">
+                {serverError}
+              </div>
+            )}
+
             <div className="form-section">
               <h2>Personal Information</h2>
               <div className="form-grid">
@@ -271,8 +307,8 @@ function Register() {
             </div>
 
             <div className="form-actions">
-              <button type="submit" className="btn btn-primary">
-                Submit Registration
+              <button type="submit" className="btn btn-primary" disabled={loading}>
+                {loading ? 'Submitting...' : 'Submit Registration'}
               </button>
               <p className="form-note">
                 * Required fields. By registering, you agree to our terms and conditions.

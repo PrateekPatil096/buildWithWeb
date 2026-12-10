@@ -131,12 +131,27 @@
 }
 
 .success-note {
-  background: rgba(255, 0, 110, 0.1);
+  background: rgba(0, 212, 255, 0.1);
   padding: 0.75rem;
   border-radius: 8px;
-  color: var(--secondary) !important;
+  color: var(--primary) !important;
   font-size: 0.85rem;
   margin: 1rem 0 1.5rem;
+}
+
+.server-error {
+  background: rgba(255, 0, 110, 0.1);
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }
 
 @media (max-width: 768px) {
